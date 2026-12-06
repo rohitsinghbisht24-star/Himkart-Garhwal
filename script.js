@@ -260,6 +260,18 @@ startAutoPlay();
     ];
 
     const products = [
+                                { id: 11001, name: "Mother Dairy Cow Milk", image: "mdcm.jpg", cat: "dbm", subcat: "All", selectedVariant: "Qty", variants: { "Qty": {price: 33, count: 0, unit: "500ML" } } },
+                                { id: 11002, name: "Panasonic Gold Plus Cell", image: "pgpc.jpg", cat: "other", subcat: "All", selectedVariant: "Qty", variants: { "Qty": {price: 20, count: 0, unit: "1" } } },
+                                { id: 11003, name: "Vim Dishwash", image: "vdm.jpg", cat: "cleaningessentials", subcat: "All", selectedVariant: "Qty", variants: { "Qty": {price: 140, count: 0, unit: "500ML" } } },
+                                { id: 11004, name: "Surf Excel( Matic)", image: "sem.jpg", cat: "cleaningessentials", subcat: "All", selectedVariant: "Qty", variants: { "Qty": {price: 255, count: 0, unit: "1 L" } } },
+                                { id: 11005, name: "Ananda Paneer", image: "anpa.jpg", cat: "dbm", subcat: "All", selectedVariant: "Qty", variants: { "Qty": {price: 91, count: 0, unit: "180G" } } },
+                                { id: 11006, name: "Pintola ( Peanut Butter Dark Chocolate)", image: "ppbdc.jpg", cat: "dbm", subcat: "All", selectedVariant: "Qty", variants: { "Qty": {price: 475, count: 0, unit: "1KG" } } },
+                                { id: 11007, name: "Pintola ( Peanut Butter Classic)", image: "ppbc.jpg", cat: "dbm", subcat: "All", selectedVariant: "Qty", variants: { "Qty": {price: 375, count: 0, unit: "1 KG" } } },
+                                { id: 11008, name: "Pintola High Protein Oats ( Caffe Mocha )", image: "phpocm.jpg", cat: "dbm", subcat: "All", selectedVariant: "Qty", variants: { "Qty": {price: 310, count: 0, unit: "400 G" } } },
+                                { id: 11009, name: "Pintola High Protein Oats ( Chocolate )", image: "phpoc.jpg", cat: "dbm", subcat: "All", selectedVariant: "Qty", variants: { "Qty": {price: 310, count: 0, unit: "400G" } } },
+                                { id: 11011, name: "Pintola High Protein Oats ( Chocolate )", image: ".jpg", cat: "dbm", subcat: "All", selectedVariant: "Qty", variants: { "Qty": {price: 620, count: 0, unit: "1KG" } } },
+                                { id: 11012, name: "Maggi Rich Tomato Ketchup", image: "mrtk.jpg", cat: "sak", subcat: "All", selectedVariant: "Qty", variants: { "Qty": {price: 100, count: 0, unit: "800G" } } },
+      
                         { id: 70001,   name: "Bikano Rosagolla",                                                image: "dir.jpg",            cat: "diwali",               subcat: "Sweets",                   selectedVariant: "L",          variants: { "L":        { price: 240, count: 0, unit: "1bx" } } },
                         { id: 70002,   name: "Bikano Gulab Jamun",                                                image: "digj.jpg",            cat: "diwali",               subcat: "Sweets",                   selectedVariant: "L",          variants: { "L":        { price: 240, count: 0, unit: "1bx" } } },
                         { id: 70003,   name: "Bikano Besan Ladu",                                                image: "dibl.jpg",            cat: "diwali",               subcat: "Sweets",                   selectedVariant: "L",          variants: { "L":        { price: 400, count: 0, unit: "280" } } },
